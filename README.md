@@ -1,0 +1,2 @@
+# TerneryOperators
+TerneryOperators
